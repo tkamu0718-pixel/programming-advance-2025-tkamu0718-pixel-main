@@ -18,10 +18,10 @@ export class Character extends Container {
      * @constructor
      * @param {number} x - X座標
      * @param {number} y - Y座標
-     * @param {number} [size=50] - キャラクターのサイズ
-     * @param {number} [color=0xff6b6b] - キャラクターの色
+     * @param {number} [size=100] - キャラクターのサイズ
+     * @param {number} [color=0x0000ff] - キャラクターの色
      */
-    constructor(x, y, size = 50, color = 0xff6b6b) {
+    constructor(x, y, size = 100, color = 0x0000ff) {
         super();
 
         /**
